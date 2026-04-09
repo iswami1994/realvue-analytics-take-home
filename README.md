@@ -26,13 +26,12 @@ To tear down:
 docker-compose down -v
 ```
 
-## Your Tasks (1.5 - 2 hours)
-
+## Your Tasks 
 Quality over quantity. It is better to do fewer tasks well than to rush through all of them.
 
 ---
 
-### Task 1: Fix Bugs (~40 min)
+### Task 1: Fix Bugs 
 
 The app has bugs across frontend and backend. Find and fix them:
 
@@ -46,7 +45,7 @@ The app has bugs across frontend and backend. Find and fix them:
 
 ---
 
-### Task 2: Fix Performance (~30 min)
+### Task 2: Fix Performance 
 
 The property listing page feels sluggish:
 
@@ -58,7 +57,7 @@ Fix the performance issues using appropriate React and Next.js patterns.
 
 ---
 
-### Task 3: Add a Feature (~30 min)
+### Task 3: Add a Feature 
 
 Add a **"Property Comparison"** feature:
 
